@@ -1280,7 +1280,7 @@
 
 					<div class="col-sm-4 text-center contact-item scrollimation fade-right">
 
-						<a class="icon" href="http://goo.gl/maps/0m7WQ" target="_blank"><i class="fa fa-map-marker fa-fw"></i></a>
+						<a class="icon" href="https://polisocio.ugr.es/facultad/localizacion-contacto" target="_blank" rel="noopener" aria-label="Ver ubicación de la Facultad"><i class="fa fa-map-marker fa-fw"></i></a>
 						<h2>Facultad Ciencias Políticas y Sociología UGR</h2>
 						<p>C/ Rector López Argueta s/n, 18071 Granada (España)</p>
 
@@ -1304,8 +1304,9 @@
 
 				</div>
 
-				<h1 class="subsection-title">O escríbenos aquí</h1>
-				<p class="subsection-description">Al continuar, se abrirá un borrador en tu aplicación de correo.</p>
+				<h1 class="subsection-title">Prepara tu mensaje</h1>
+				<p class="subsection-description">Abre un borrador en tu aplicación de correo o copia el mensaje para enviarlo a <a href="mailto:rsoriano@ugr.es">rsoriano@ugr.es</a> desde tu correo web.</p>
+				<noscript><p class="text-center">Puedes escribir directamente a <a href="mailto:rsoriano@ugr.es">rsoriano@ugr.es</a>.</p></noscript>
 
 				<div class="row">
 
@@ -1316,7 +1317,7 @@
 						<div class="form-group">
 						  <label class="control-label" for="contact-name">Nombre</label>
 						  <div class="controls">
-							<input id="contact-name" required name="contactName" placeholder="Nombre" class="form-control requiredField label_better" type="text">
+							<input id="contact-name" required autocomplete="name" placeholder="Nombre" class="form-control requiredField label_better" type="text">
 							<i class="fa fa-user"></i>
 						  </div>
 						</div><!-- End name input -->
@@ -1324,7 +1325,7 @@
 						<div class="form-group">
 						  <label class="control-label" for="contact-mail">Email</label>
 						  <div class=" controls">
-							<input id="contact-mail" required name="email" placeholder="Email" class="form-control requiredField label_better" type="email">
+							<input id="contact-mail" required autocomplete="email" placeholder="Email" class="form-control requiredField label_better" type="email">
 							<i class="fa fa-envelope"></i>
 						  </div>
 						</div><!-- End email input -->
@@ -1332,12 +1333,18 @@
 						<div class="form-group">
 						  <label class="control-label" for="contact-message">Mensaje</label>
 							<div class="controls">
-								<textarea id="contact-message" required name="comments"  placeholder="Mensaje" class="form-control requiredField label_better" rows="6"></textarea>
+								<textarea id="contact-message" required placeholder="Mensaje" class="form-control requiredField label_better" rows="6"></textarea>
 								<i class="fa fa-comment"></i>
 							</div>
 						</div><!-- End textarea -->
 
-						<p><button type="submit" class="btn btn-qubico btn-block" disabled><i class="fa fa-location-arrow"></i>Abrir borrador</button></p>
+						<p><button type="submit" class="btn btn-qubico btn-block" value="draft" disabled><i class="fa fa-envelope" aria-hidden="true"></i>Abrir borrador</button></p>
+						<p><button type="submit" class="btn btn-default btn-block" value="copy" disabled>Copiar mensaje</button></p>
+						<p id="contact-status" class="small" role="status"></p>
+						<div id="contact-copy-fallback" class="form-group" hidden>
+							<label class="sr-only" for="contact-copy-text">Mensaje para copiar</label>
+							<textarea id="contact-copy-text" class="form-control" rows="6" readonly></textarea>
+						</div>
 
 
 					</form><!-- End contact-form -->
