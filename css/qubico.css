@@ -2446,6 +2446,14 @@ a:focus,
 }
 
 @media (max-width: 767px) {
+    .scrollimation.fade-left,
+    .scrollimation.fade-right {
+        transform: none;
+    }
+
+    .container.cta > .row {
+        margin-inline: 0;
+    }
     
     body,p{
         font-size:16px;

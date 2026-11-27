@@ -12,5 +12,7 @@ contactForm.addEventListener('submit', (event) => {
         fields.get('comments')
     ].join('\r\n'));
 
-    window.location.href = contactForm.action + '?subject=' + subject + '&body=' + message;
+    window.location.href = 'mailto:' + contactForm.dataset.recipient + '?subject=' + subject + '&body=' + message;
 });
+
+contactForm.querySelector('button[type="submit"]').disabled = false;

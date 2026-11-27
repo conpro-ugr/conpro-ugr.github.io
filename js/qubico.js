@@ -40,7 +40,7 @@ $(document).ready(function() {
 		e.preventDefault();
 
 		if ($('.navbar-collapse').hasClass('in')){
-			$('.navbar-collapse').removeClass('in').addClass('collapse');
+			$('.navbar-collapse').collapse('hide');
 		}
 	});
 
